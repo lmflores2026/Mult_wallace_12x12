@@ -5,7 +5,7 @@ Este archivo se usa para generar la pagina de documentacion del proyecto.
 ## Como funciona
 
 Multiplicador combinacional sin signo de 12x12 bits con arbol de reduccion
-tipo Wallace/Dadda (99 sumadores completos, 11 medios sumadores, 5 etapas) y un
+tipo Wallace (99 sumadores completos, 11 medios sumadores, 5 etapas) y un
 sumador final de dos filas. Los operandos A y B se guardan en registros y el
 producto de 24 bits se registra a la salida. Como el chip solo tiene 8 pines de
 entrada y 8 de salida, los datos entran y salen por bytes.
